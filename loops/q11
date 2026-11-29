@@ -1,4 +1,4 @@
-// A C program to reverse a given number.
+// A C program to reverse a given positive number.
 #include <stdio.h>
 int main()
 {
