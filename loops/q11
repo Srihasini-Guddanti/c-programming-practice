@@ -12,4 +12,5 @@ int main()
             rev = rev*10 + rem;
         }
     printf(" reverse of %d is %d\n",copy,rev);
+return 0;
 }
