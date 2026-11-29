@@ -1,0 +1,21 @@
+// A C program to check whether a given number is prime number.
+#include <stdio.h>
+int main()
+{
+    int num,copy,i,c=0;
+    printf("Enter the number:\n");
+    scanf("%d",&num);
+    copy=num;
+    for(i=1; i <= num; i++)
+        {
+        if(num % i == 0)
+            c++;
+        }
+    if(copy<0 || copy == 0 || copy == 1)
+        printf("%d is neither prime nor composite",copy);
+    else if(c == 2)
+        printf(" %d is a prime number",copy);
+    else
+        printf("%d is not a prime",copy);
+   return 0;
+}
